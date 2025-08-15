@@ -1,0 +1,24 @@
+import dotenv from 'dotenv';
+dotenv.config();
+
+export const WEBHOOK_URLS = [
+  process.env.DISCORD_WEBHOOK_ROOM_1,
+  process.env.DISCORD_WEBHOOK_ROOM_2,
+  process.env.DISCORD_WEBHOOK_ROOM_3,
+  process.env.DISCORD_WEBHOOK_ROOM_4,
+];
+
+export const TEXT_TEMPLATES = {
+  MODE_VERSUS: '対戦モード',
+  BIOME_PLAIN: 'スタート地点: モノレール平原',
+  STATION_INFINITY: '駅の数: ∞（無限）',
+  SPEED_2X: 'スピード倍率: 2x',
+  SPEED_3X: '**スピード倍率: 3x**',
+  TEAM_FIXED: '固定チーム: ☑（有効）',
+  ENGINE_STEAM: 'エンジン: ハイドロ汽車',
+  ENGINE_PUSHER: '**エンジン: 推進式エンジン**',
+
+  CARTRIDGE_HIGHLANDER: '**カートリッジに被りがない**',
+  CARTRIDGE_SPECIALIST: '**各プレイヤー、パッシブカートリッジが1種類だけ**',
+  CARTRIDGE_CLASSIC: '**各プレイヤー、アクションカートリッジを装備していない**',
+}
