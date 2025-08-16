@@ -1,14 +1,14 @@
 import dotenv from 'dotenv';
 dotenv.config();
 
-export const WEBHOOK_URLS = [
-  process.env.DISCORD_WEBHOOK_ROOM_1,
-  process.env.DISCORD_WEBHOOK_ROOM_2,
-  process.env.DISCORD_WEBHOOK_ROOM_3,
-  process.env.DISCORD_WEBHOOK_ROOM_4,
-];
+export const WEBHOOK_URL = {
+  1: process.env.DISCORD_WEBHOOK_ROOM_1,
+  2: process.env.DISCORD_WEBHOOK_ROOM_2,
+  3: process.env.DISCORD_WEBHOOK_ROOM_3,
+  4: process.env.DISCORD_WEBHOOK_ROOM_4,
+};
 
-export const TEXT_TEMPLATES = {
+export const TEXT_TEMPLATE = {
   MODE_VERSUS: '対戦モード',
   BIOME_PLAIN: 'スタート地点: モノレール平原',
   STATION_INFINITY: '駅の数: ∞（無限）',
@@ -23,7 +23,7 @@ export const TEXT_TEMPLATES = {
   CARTRIDGE_CLASSIC: '**各プレイヤー、アクションカートリッジを装備していない**',
 };
 
-export const TEAM_ROLE_MENTIONS = {
+export const TEAM_ROLE_MENTION = {
   1: '<@&1377279378983223306>',
   2: '<@&1377279659347017839>',
   3: '<@&1377279698903765123>',
