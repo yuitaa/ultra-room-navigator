@@ -35,3 +35,5 @@ export const TEAM_ROLE_MENTION = {
   7: '<@&1401916383142608997>',
   8: '<@&1403012226142437406>',
 };
+
+export const WEBHOOK_AVATAR = 'https://cdn.discordapp.com/icons/1377277397724037282/312c1e700d08f9806b00b1727b587125.png?size=512';
