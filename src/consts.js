@@ -19,7 +19,7 @@ export const TEXT_TEMPLATE = {
   ENGINE_PUSHER: '**エンジン: 推進式エンジン**',
 
   CARTRIDGE_HIGHLANDER: '**カートリッジに被りがない**',
-  CARTRIDGE_SPECIALIST: '**各プレイヤー、パッシブカートリッジが1種類だけ**',
+  CARTRIDGE_SPECIALIST: '**各プレイヤー、パッシブカートリッジが1種類だけである**',
   CARTRIDGE_CLASSIC: '**各プレイヤー、アクションカートリッジを装備していない**',
 
   REVERSE_RUN_RULE: 'そして、『**2駅目以降でワゴンの並びを変更する**』ことを忘れず行ってください！',
