@@ -1,5 +1,6 @@
 import { match } from './matches.js';
 import { sendMessage } from './discord.js';
+//import { sendMessage } from './discord.test.js';
 import { WEBHOOK_URL } from './consts.js';
 
 const ARGUMENT = process.argv[2] ?? '';
