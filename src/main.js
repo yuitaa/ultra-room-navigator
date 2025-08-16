@@ -18,8 +18,7 @@ selectedMatch.teams.forEach(team => {
   sendMessage(
     WEBHOOK_URL[roomNumber],
 
-    `**${roundText}**${roomNumber ? ` Room ${roomNumber}` : ''}
-${team[0]} vs ${team[1]}
+    `${team[0]} vs ${team[1]}
 ${team[0]} のリーダーはオンラインロビーを作成してください！
 作成完了後、このチャットにルームIDを記載してください！（例：RoomID: XXXXX）
 
@@ -37,7 +36,7 @@ ${team[0]} が上（赤チーム）、${team[1]} が下（青チーム）に乗�
 報告例（自チームの勝利駅数が4、相手チームの勝利駅数が2で勝利した場合）
 > [@チームへのメンション] win 4-2`,
 
-    `試合案内${roomNumber ? ` | Room ${roomNumber}` : ''}`
+    `試合案内 | ${roundText}${roomNumber ? ` Room ${roomNumber}` : ''}`
   );
 
   roomNumber += 1;
