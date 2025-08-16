@@ -56,7 +56,7 @@ export const specialRule = {
     TEXT_TEMPLATE.CARTRIDGE_SPECIALIST,
   ),
 
-  reverse_run: new SpecialRule(
+  reverseRun: new SpecialRule(
     'バック走',
     [
       TEXT_TEMPLATE.MODE_VERSUS,
