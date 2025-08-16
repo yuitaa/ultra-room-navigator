@@ -25,7 +25,7 @@ ${team[0]} のリーダーはオンラインロビーを作成してください
 
 特殊ルールは **${specialRule.name}** です。
 すべてのプレイヤーで${specialRule.buildRuleText()}に設定されていること\
-${specialRule.cartridgeRule ? `、そして「${specialRule.cartridgeRule}」こと` : ''}を確認してください。\
+${specialRule.cartridgeRule ? `、そして『${specialRule.cartridgeRule}』こと` : ''}を確認してください。\
 ${specialRule.ruleAdditionalText ? ('\n' + specialRule.ruleAdditionalText) : ''}
 ${team[0]} が上（赤チーム）、${team[1]} が下（青チーム）に乗りゲームを開始してください。
 
