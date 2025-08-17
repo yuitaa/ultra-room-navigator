@@ -32,7 +32,7 @@ U.L.T.R.A. の試合の組み合わせと特別ルールをDiscordに通知す�
 以下のコマンドを実行することで、指定した試合の案内がDiscordに送信されます。
 
 ```bash
-node src/main.js [match_key]
+node . [match_key]
 ```
 
 `[match_key]`には、通知したい試合のキーを指定します。
@@ -41,7 +41,7 @@ node src/main.js [match_key]
 予選第1試合の情報を通知したい場合：
 
 ```bash
-node src/main.js pre1
+node . pre1
 ```
 
 ### 利用可能な試合キー
