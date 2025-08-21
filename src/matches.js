@@ -10,7 +10,7 @@ export const match = {
       [TEAM_ROLE_MENTION[2], TEAM_ROLE_MENTION[7]],
       [TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[3]],
       [TEAM_ROLE_MENTION[4], TEAM_ROLE_MENTION[5]],
-    ]
+    ],
   },
   pre2: {
     roundText: '予選第2試合',
@@ -20,7 +20,7 @@ export const match = {
       [TEAM_ROLE_MENTION[8], TEAM_ROLE_MENTION[6]],
       [TEAM_ROLE_MENTION[5], TEAM_ROLE_MENTION[2]],
       [TEAM_ROLE_MENTION[4], TEAM_ROLE_MENTION[3]],
-    ]
+    ],
   },
   pre3: {
     roundText: '予選第3試合',
@@ -30,7 +30,7 @@ export const match = {
       [TEAM_ROLE_MENTION[5], TEAM_ROLE_MENTION[7]],
       [TEAM_ROLE_MENTION[8], TEAM_ROLE_MENTION[4]],
       [TEAM_ROLE_MENTION[3], TEAM_ROLE_MENTION[2]],
-    ]
+    ],
   },
   pre4: {
     roundText: '予選第4試合',
@@ -40,7 +40,7 @@ export const match = {
       [TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[4]],
       [TEAM_ROLE_MENTION[7], TEAM_ROLE_MENTION[3]],
       [TEAM_ROLE_MENTION[2], TEAM_ROLE_MENTION[8]],
-    ]
+    ],
   },
   pre5: {
     roundText: '予選第5試合',
@@ -50,7 +50,7 @@ export const match = {
       [TEAM_ROLE_MENTION[3], TEAM_ROLE_MENTION[5]],
       [TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[2]],
       [TEAM_ROLE_MENTION[8], TEAM_ROLE_MENTION[7]],
-    ]
+    ],
   },
   pre6: {
     roundText: '予選第6試合',
@@ -60,7 +60,7 @@ export const match = {
       [TEAM_ROLE_MENTION[4], TEAM_ROLE_MENTION[2]],
       [TEAM_ROLE_MENTION[8], TEAM_ROLE_MENTION[5]],
       [TEAM_ROLE_MENTION[7], TEAM_ROLE_MENTION[6]],
-    ]
+    ],
   },
   pre7: {
     roundText: '予選第7試合',
@@ -70,6 +70,6 @@ export const match = {
       [TEAM_ROLE_MENTION[3], TEAM_ROLE_MENTION[8]],
       [TEAM_ROLE_MENTION[7], TEAM_ROLE_MENTION[4]],
       [TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[5]],
-    ]
+    ],
   },
-}
+};

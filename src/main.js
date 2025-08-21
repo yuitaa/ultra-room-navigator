@@ -5,7 +5,7 @@ import { WEBHOOK_URL } from './consts.js';
 
 const ARGUMENT = process.argv[2] ?? '';
 
-if (!(Object.keys(match).includes(ARGUMENT))) {
+if (!Object.keys(match).includes(ARGUMENT)) {
   console.log('指定されたキーは定義されていません');
   process.exit(0);
 }
@@ -15,7 +15,7 @@ const roundText = selectedMatch.roundText;
 const specialRule = selectedMatch.rule;
 let roomNumber = 1;
 
-selectedMatch.teams.forEach(team => {
+selectedMatch.teams.forEach((team) => {
   sendMessage(
     WEBHOOK_URL[roomNumber],
 
@@ -25,9 +25,15 @@ ${team[0]} のリーダーはオンラインロビーを作成してください
 
 特殊ルールは **${specialRule.name}** です。
 すべてのプレイヤーで${specialRule.buildRuleText()}に設定されていること\
-${specialRule.cartridgeRule ? `、そして『${specialRule.cartridgeRule}』こと` : ''}を確認してください。\
-${specialRule.ruleAdditionalText ? ('\n' + specialRule.ruleAdditionalText) : ''}
-${team[0]} が上（赤チーム）、${team[1]} が下（青チーム）に乗りゲームを開始してください。
+${
+  specialRule.cartridgeRule
+    ? `、そして『${specialRule.cartridgeRule}』こと`
+    : ''
+}を確認してください。\
+${specialRule.ruleAdditionalText ? '\n' + specialRule.ruleAdditionalText : ''}
+${team[0]} が上（赤チーム）、${
+      team[1]
+    } が下（青チーム）に乗りゲームを開始してください。
 
 入室後確認・準備が整ったチームはこのチャットに『rdy』と記載をお願いします！
 両チームのrdyを確認したら試合を始めてください！

@@ -9,24 +9,19 @@ class SpecialRule {
   }
 
   buildRuleText() {
-    return this.rules
-      .map(t => `『${t}』`)
-      .join('');
+    return this.rules.map((t) => `『${t}』`).join('');
   }
 }
 
 export const specialRule = {
-  turbo: new SpecialRule(
-    'ターボモード',
-    [
-      TEXT_TEMPLATE.MODE_VERSUS,
-      TEXT_TEMPLATE.STATION_INFINITY,
-      TEXT_TEMPLATE.SPEED_3X,
-      TEXT_TEMPLATE.TEAM_FIXED,
-      TEXT_TEMPLATE.ENGINE_PUSHER,
-      TEXT_TEMPLATE.BIOME_PLAIN,
-    ],
-  ),
+  turbo: new SpecialRule('ターボモード', [
+    TEXT_TEMPLATE.MODE_VERSUS,
+    TEXT_TEMPLATE.STATION_INFINITY,
+    TEXT_TEMPLATE.SPEED_3X,
+    TEXT_TEMPLATE.TEAM_FIXED,
+    TEXT_TEMPLATE.ENGINE_PUSHER,
+    TEXT_TEMPLATE.BIOME_PLAIN,
+  ]),
 
   highlander: new SpecialRule(
     'ハイランダー',
@@ -39,7 +34,7 @@ export const specialRule = {
       TEXT_TEMPLATE.BIOME_PLAIN,
     ],
     null,
-    TEXT_TEMPLATE.CARTRIDGE_HIGHLANDER,
+    TEXT_TEMPLATE.CARTRIDGE_HIGHLANDER
   ),
 
   specialist: new SpecialRule(
@@ -53,7 +48,7 @@ export const specialRule = {
       TEXT_TEMPLATE.BIOME_PLAIN,
     ],
     null,
-    TEXT_TEMPLATE.CARTRIDGE_SPECIALIST,
+    TEXT_TEMPLATE.CARTRIDGE_SPECIALIST
   ),
 
   reverseRun: new SpecialRule(
@@ -66,7 +61,7 @@ export const specialRule = {
       TEXT_TEMPLATE.ENGINE_PUSHER,
       TEXT_TEMPLATE.BIOME_PLAIN,
     ],
-    TEXT_TEMPLATE.REVERSE_RUN_RULE,
+    TEXT_TEMPLATE.REVERSE_RUN_RULE
   ),
 
   classic: new SpecialRule(
@@ -80,6 +75,6 @@ export const specialRule = {
       TEXT_TEMPLATE.BIOME_PLAIN,
     ],
     null,
-    TEXT_TEMPLATE.CARTRIDGE_CLASSIC,
+    TEXT_TEMPLATE.CARTRIDGE_CLASSIC
   ),
 };

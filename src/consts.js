@@ -19,10 +19,12 @@ export const TEXT_TEMPLATE = {
   ENGINE_PUSHER: '**エンジン: 推進式エンジン**',
 
   CARTRIDGE_HIGHLANDER: '**カートリッジに被りがない**',
-  CARTRIDGE_SPECIALIST: '**各プレイヤー、パッシブカートリッジが1種類だけである**',
+  CARTRIDGE_SPECIALIST:
+    '**各プレイヤー、パッシブカートリッジが1種類だけである**',
   CARTRIDGE_CLASSIC: '**各プレイヤー、アクションカートリッジを装備していない**',
 
-  REVERSE_RUN_RULE: 'そして、『**2駅目以降でワゴンの並びを変更する**』ことを忘れず行ってください！',
+  REVERSE_RUN_RULE:
+    'そして、『**2駅目以降でワゴンの並びを変更する**』ことを忘れず行ってください！',
 };
 
 export const TEAM_ROLE_MENTION = {
@@ -36,4 +38,5 @@ export const TEAM_ROLE_MENTION = {
   8: '<@&1403012226142437406>',
 };
 
-export const WEBHOOK_AVATAR = 'https://cdn.discordapp.com/icons/1377277397724037282/312c1e700d08f9806b00b1727b587125.png?size=512';
+export const WEBHOOK_AVATAR =
+  'https://cdn.discordapp.com/icons/1377277397724037282/312c1e700d08f9806b00b1727b587125.png?size=512';
