@@ -72,4 +72,19 @@ export const match = {
       [TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[5]],
     ],
   },
+  final1: {
+    roundText: '決勝第1試合',
+    rule: specialRule.reverseRun,
+    teams: [[TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[4]]],
+  },
+  final2: {
+    roundText: '決勝第2試合',
+    rule: specialRule.specialist,
+    teams: [[TEAM_ROLE_MENTION[6], TEAM_ROLE_MENTION[4]]],
+  },
+  final3: {
+    roundText: '決勝第3試合',
+    rule: specialRule.highlander,
+    teams: [[TEAM_ROLE_MENTION[4], TEAM_ROLE_MENTION[6]]],
+  },
 };
